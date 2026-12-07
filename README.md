@@ -1,2 +1,4 @@
-# my-first-project_<260401041>
-My First GitHub Repository
+# My First Project 
+## About 
+This is my first GitHub repository created in ICT Lab. 
+## Student Info - Name: [Muhammad] - Program: BEEE - Date: December, 2026
